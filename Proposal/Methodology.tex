@@ -1,0 +1,25 @@
+\chapter{Methodology}
+
+\section{System Design}
+The system follows a linear, automated pipeline from traffic capture to administrative action. The proposed system monitors network traffic, identifies malicious activities, and automatically applies preventive measures against detected threats. The overall architecture combines the strengths of machine learning-based anomaly detection with automated response mechanisms, creating an intelligent security solution capable of detecting both known and previously unseen attacks while maintaining interpretability through Explainable AI techniques.
+
+
+\section{Proposed Block Diagram}
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.6\textwidth]{assets/block-diagram.png}
+    \caption{Block Diagram of Explainable machine learning based Intrusion Detection and Prevention System (IDPS)}
+\end{figure}
+
+\subsection{Dataset Collection}
+The project utilizes the NSL-KDD and CICIDS2017 datasets. CICIDS2017 is specifically selected because it contains realistic, up-to-date network attacks and reflects modern network traffic.
+
+
+\subsection{Detection Layer}
+An ensemble model (Random Forest or XGBoost) analyzes the traffic patterns. Then unlike binary systems, this IDS classifies traffic into three categories: Allow, Soft-Block, Hard-Block where Soft Block represents suspicious activity and Hard Block represents confirmed high risk attacks.
+
+\subsection{Explainability Layer}
+To bridge the "black-box" gap, SHAP (SHapley Additive exPlanations) is integrated into the workflow. SHAP provides both global insights (which features matter most for general security) and local insights (why a specific packet was flagged).
+
+\subsection{Prevention Layer}
+The prevention engine automatically translates prediction into a firewall command. The final enforcement layer that adds rules to drop malicious IP addresses in real-time. Once an attack is categorized as a "Hard Block," the prevention engine automatically extracts the Source IP address.

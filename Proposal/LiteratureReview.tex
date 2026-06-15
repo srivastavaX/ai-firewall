@@ -1,0 +1,28 @@
+\chapter{Literature Review}
+
+\section{Historical Background}
+Traditionally, IDS relied on predefined rules or signatures to identify known threats. Neural networks and ensemble models earned the name "black boxes" because their internal logic was nearly impossible to decipher \cite{xai1} \cite{ref6}. While IDS was designed for human intervention, the need for faster defense led to Intrusion Prevention Systems (IPS) \cite{MEBAWONDU2020e00497}.
+
+\section{Limitations of Traditional Security Systems}
+In Ref. \cite{SOWMYA2023100827}, the author gave a comprehensive review and comparison of various Artificial Intelligence (AI) models used for Intrusion Detection Systems (IDS). Traditional systems often suffer from high false-positive rates, leading to "alert fatigue". In Ref. \cite{ang2025}, the author proposed that the fundamental mismatch between static rules and dynamic threats explains why even the most well-funded organizations struggle with traditional IDS systems.
+
+\section{Machine Learning and Transition from Detection to Automated Prevention (IPS)}
+ML-based systems address these gaps by identifying intricate patterns and anomalies within massive datasets. Algorithms such as Random Forest, XGBoost, and K-Nearest Neighbor (K-NN) have demonstrated high accuracy, often exceeding 99\% on benchmark datasets like NSL-KDD \cite{HAMIDOU2025100738} \cite{SOWMYA2023100827}. In Ref. \cite{HAMIDOU2025100738}, the author concludes that Random Forest (RF) had consistently identified as a top performer due to its robustness against overfitting and ability to handle large feature sets. Gradient-boosting algorithms (like XGBoost) are favored for their speed and effectiveness in handling categorical data \cite{xai2} \cite{HAMIDOU2025100738}.
+
+\section{Evaluation Metrics}
+In Ref. \cite{xai2}, the author warns that accuracy can be misleading because cybersecurity datasets are often highly imbalanced, where benign traffic significantly outweighs attack instances. This is where precision, F1-Score, recall and FPR/FNR becomes crucial \cite{ampatzi2024} \cite{xai1}. When Explainable AI (XAI) techniques like SHAP are integrated, the quality of the explanations themselves must be assessed using specific qualitative and quantitative criteria \cite{xai1}.
+
+\section{Standard Datasets}
+In Ref. \cite{Ghurab_Gaphari_Alshami_Alshamy_Othman_2021}, the author proposed that the development of AI-based IDS rely on public datasets that simulate realistic network environments.
+
+Benchmark dataset includes:
+\begin{itemize}
+    \item NSL-KDD (a refined non-redundant version of KDD99), a widely used benchmark standard for evaluating IDS \cite{HAMIDOU2025100738}.
+    \item Recent studies have used CICIDS2017 (A modern NIDS dataset) to achieve high accuracy with various algorithms \cite{Ghurab_Gaphari_Alshami_Alshamy_Othman_2021}
+\end{itemize}
+
+\section{The Need for Explainable AI in Cybersecurity}
+The lack of transparency in high-performing AI models creates a critical trust gap for security analysts since comprehending the logic underlying danger identification is crucial \cite{xai1}. In Ref. \cite{xai2}, the author proposed that XAI-enhanced IDS allow analysts to identify root causes, reduce false alarms by validating predictions, and meet regulatory requirements for auditable decision-making.
+
+\section{Gaps and Challenges}
+Although existing studies have already applied machine learning, AI models, they are fundamentally perceived as "black-box" models. This opacity means that internal decision-making processes are hidden, leaving security analysts unable to determine which specific features or factors triggered an alert. Another significant gap exists in how AI-based security systems are benchmarked. The majority of existing research prioritizes Accuracy as the primary performance indicator. However, the sources argue that accuracy is an insufficient and often misleading metric in cybersecurity.

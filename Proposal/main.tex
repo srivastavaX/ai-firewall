@@ -1,0 +1,94 @@
+\documentclass[12pt]{report}
+
+
+% ------- PACKAGES ------------------------------------------------------------
+\usepackage[left=1.5in, right=1in, top=1.5in, bottom=1in, a4paper]{geometry}
+\usepackage{times}
+\usepackage{mathptmx}
+\usepackage{lipsum}  % random placeholder text
+\usepackage{graphicx}   % image support
+\usepackage{setspace}   % for line spacing control
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{url}
+\usepackage{caption}
+\usepackage{setspace}
+\usepackage{tocloft}
+\usepackage[
+    backend=biber,
+    style=ieee
+    % style=authoryear
+]{biblatex}
+\addbibresource{references.bib}
+
+
+% ------- FORMATTING ----------------------------------------------------------
+\newcommand{\coverline}[1]{%
+    {\bfseries\fontsize{14}{16}\selectfont #1\par\vspace{0.3cm}}%
+}
+
+\titlespacing{\chapter}{0pt}{-24pt}{12pt}
+\titlespacing{\section}{0pt}{16pt}{16pt}
+\titlespacing{\subsection}{0pt}{16pt}{16pt}
+\titlespacing{\subsubsection}{0pt}{16pt}{16pt}
+
+\titleformat{\chapter}[display]{\centering\fontsize{14pt}{12pt}\bfseries}{\MakeUppercase{\chaptertitlename\ \thechapter}}{12pt}{}
+\titleformat{\section}{\fontsize{12pt}{16pt}\bfseries\raggedright}{\thesection}{0.5em}{}
+\titleformat{\subsection}{\fontsize{12pt}{16pt}\bfseries\raggedright}{\thesubsection}{0.5em}{}
+\titleformat{\subsubsection}{\fontsize{12pt}{16pt}\bfseries\raggedright}{\thesubsubsection}{0.5em}{}
+\titleformat{\paragraph}{\fontsize{12pt}{0pt}\bfseries\raggedright}{\theparagraph}{0.5em}{}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+% Adjust the spacing for the TABLE OF CONTENT
+\renewcommand{\cftbeforetoctitleskip}{-18pt} % Space before the TOC title
+\renewcommand{\cftaftertoctitleskip}{12pt} % Space after the TOC title
+\renewcommand{\cftbeforechapskip}{9pt} % Space before each chapter entry
+\renewcommand{\cftbeforesecskip}{9pt} % Space before each section entry
+\renewcommand{\cftbeforesubsecskip}{9pt} % Space before each section entry
+\renewcommand{\contentsname}{\fontsize{14}{16}\bfseries TABLE OF CONTENTS}
+
+% Adjust the spacing for the LIST OF FIGURES
+\renewcommand{\cftbeforeloftitleskip}{-18pt} % Space before the LOF title
+\renewcommand{\cftafterloftitleskip}{12pt} % Space after the LOF title
+\renewcommand{\cftbeforefigskip}{10pt} % Space before each figure entry
+\renewcommand{\listfigurename}{\fontsize{14}{16}\bfseries LIST OF FIGURES}
+\renewcommand{\cftfigpresnum}{\figurename\ }
+\renewcommand{\cftfigaftersnum}{:}
+\renewcommand{\cftfigaftersnumb}{\hspace{2.5em}} 
+
+% Adjust the spacing for the LIST OF TABLES
+\renewcommand{\cftbeforelottitleskip}{-18pt} % Space before the LOT title
+\renewcommand{\cftafterlottitleskip}{12pt} % Space after the LOT title
+\renewcommand{\cftbeforetabskip}{10pt} % Space before each table entry
+\renewcommand{\listtablename}{\fontsize{14}{16}\bfseries LIST OF TABLES}
+\renewcommand{\cfttabpresnum}{Table\ }
+\renewcommand{\cfttabaftersnum}{:}
+\renewcommand{\cfttabaftersnumb}{\hspace{2.5em}}
+
+% \renewcommand{\bibname}{References}
+\DefineBibliographyStrings{english}{
+  bibliography = {References}
+}
+
+\pagenumbering{arabic}
+
+% ------- DOCUMENT ------------------------------------------------------------
+\begin{document}
+
+\include{CoverPage}
+
+{\centering{\tableofcontents}}\newpage
+
+\include{Introduction}
+\include{LiteratureReview}
+\include{Methodology}
+\include{ExpectedOutput}
+% \include{References}
+\printbibliography
+
+\end{document}

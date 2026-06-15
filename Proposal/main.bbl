@@ -1,0 +1,354 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{xai1}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=a510af2139e45d24574a1d2290d02c0e}{%
+           family={Sharma},
+           familyi={S\bibinitperiod},
+           given={Anshika},
+           giveni={A\bibinitperiod}}}%
+        {{hash=acf4ef87436d6a3573d410f5588df3d0}{%
+           family={Rani},
+           familyi={R\bibinitperiod},
+           given={Shalli},
+           giveni={S\bibinitperiod}}}%
+        {{hash=c634f1a4f79dd7a84be1abc2b3190676}{%
+           family={Shabaz},
+           familyi={S\bibinitperiod},
+           given={Mohammad},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{eba35c757ddfac7dbe22a1172def3a5e}
+      \strng{fullhash}{d37448505254d608d4a99ec6c63928fc}
+      \strng{fullhashraw}{d37448505254d608d4a99ec6c63928fc}
+      \strng{bibnamehash}{d37448505254d608d4a99ec6c63928fc}
+      \strng{authorbibnamehash}{d37448505254d608d4a99ec6c63928fc}
+      \strng{authornamehash}{eba35c757ddfac7dbe22a1172def3a5e}
+      \strng{authorfullhash}{d37448505254d608d4a99ec6c63928fc}
+      \strng{authorfullhashraw}{d37448505254d608d4a99ec6c63928fc}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ICT Express}
+      \field{number}{6}
+      \field{title}{A comprehensive review of explainable AI in cybersecurity: Decoding the black box}
+      \field{volume}{11}
+      \field{year}{2025}
+      \field{pages}{1200\bibrangedash 1219}
+      \range{pages}{20}
+    \endentry
+    \entry{ref6}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=c591d4ab815cf079e3c9ae5f06d149e5}{%
+           family={Marino},
+           familyi={M\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+        {{hash=da77b361aa3cf3d01b7b99ef5c7dd4b9}{%
+           family={Wickramasinghe},
+           familyi={W\bibinitperiod},
+           given={Chathurika},
+           giveni={C\bibinitperiod}}}%
+        {{hash=cf84f0e168933e459a4dece1d450b65a}{%
+           family={Manic},
+           familyi={M\bibinitperiod},
+           given={Milos},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{e5965c369ba42731d4f4e20a63eee846}
+      \strng{fullhash}{d3796866dedf78e7d7d696aa87a922b8}
+      \strng{fullhashraw}{d3796866dedf78e7d7d696aa87a922b8}
+      \strng{bibnamehash}{d3796866dedf78e7d7d696aa87a922b8}
+      \strng{authorbibnamehash}{d3796866dedf78e7d7d696aa87a922b8}
+      \strng{authornamehash}{e5965c369ba42731d4f4e20a63eee846}
+      \strng{authorfullhash}{d3796866dedf78e7d7d696aa87a922b8}
+      \strng{authorfullhashraw}{d3796866dedf78e7d7d696aa87a922b8}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{11}
+      \field{title}{An Adversarial Approach for Explainable AI in Intrusion Detection Systems}
+      \field{year}{2018}
+    \endentry
+    \entry{MEBAWONDU2020e00497}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=6710f19a457f5dada2f26cf7dc6bb224}{%
+           family={Mebawondu},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi Olamantanmi},
+           giveni={J\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+        {{hash=32c84a051ebe294511b46a8f29650d4f}{%
+           family={Alowolodu},
+           familyi={A\bibinitperiod},
+           given={Olufunso\bibnamedelima D.},
+           giveni={O\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=fbdb68111bcf20d29ef419506d4d95ee}{%
+           family={Mebawondu},
+           familyi={M\bibinitperiod},
+           given={Jacob\bibnamedelima O.},
+           giveni={J\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+        {{hash=d47d158135424aa56aee441280c3cecd}{%
+           family={Adetunmbi},
+           familyi={A\bibinitperiod},
+           given={Adebayo\bibnamedelima O.},
+           giveni={A\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+      }
+      \strng{namehash}{602864b9a7ad94c48b6329fcf426b420}
+      \strng{fullhash}{d2efa369dcb445eebfa31ab077a74350}
+      \strng{fullhashraw}{d2efa369dcb445eebfa31ab077a74350}
+      \strng{bibnamehash}{d2efa369dcb445eebfa31ab077a74350}
+      \strng{authorbibnamehash}{d2efa369dcb445eebfa31ab077a74350}
+      \strng{authornamehash}{602864b9a7ad94c48b6329fcf426b420}
+      \strng{authorfullhash}{d2efa369dcb445eebfa31ab077a74350}
+      \strng{authorfullhashraw}{d2efa369dcb445eebfa31ab077a74350}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Scientific African}
+      \field{title}{Network intrusion detection system using supervised learning paradigm}
+      \field{volume}{9}
+      \field{year}{2020}
+      \field{pages}{e00497}
+      \range{pages}{-1}
+      \keyw{Artificial neural network,Multi-layer perceptron,Gain ratio,Accuracy,UNSW-NB15 dataset}
+    \endentry
+    \entry{SOWMYA2023100827}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=7f47275cd002c813cf84f23c2d4364e5}{%
+           family={Sowmya},
+           familyi={S\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=79cd1606960e2e6e816a09dfe5f0bb1b}{%
+           family={{Mary Anita}},
+           familyi={M\bibinitperiod},
+           given={E.A.},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{09ee8f06480b0ab57948d00a78366301}
+      \strng{fullhash}{09ee8f06480b0ab57948d00a78366301}
+      \strng{fullhashraw}{09ee8f06480b0ab57948d00a78366301}
+      \strng{bibnamehash}{09ee8f06480b0ab57948d00a78366301}
+      \strng{authorbibnamehash}{09ee8f06480b0ab57948d00a78366301}
+      \strng{authornamehash}{09ee8f06480b0ab57948d00a78366301}
+      \strng{authorfullhash}{09ee8f06480b0ab57948d00a78366301}
+      \strng{authorfullhashraw}{09ee8f06480b0ab57948d00a78366301}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Measurement: Sensors}
+      \field{title}{A comprehensive review of AI based intrusion detection system}
+      \field{volume}{28}
+      \field{year}{2023}
+      \field{pages}{100827}
+      \range{pages}{1}
+    \endentry
+    \entry{ang2025}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=0f4796d7d35e3ded0fec7e93f744a06e}{%
+           family={Ang},
+           familyi={A\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=63a235349148424817d5e481b9bb5c19}{%
+           family={Ho},
+           familyi={H\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=b754647a1b049dba68d1ea7124f2b722}{%
+           family={Huy},
+           familyi={H\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=710c65367a0ecbf81fd278b56f325ac9}{%
+           family={Janarthanan},
+           familyi={J\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{b62c103cf4b9234951da17a451191042}
+      \strng{fullhash}{d6d1c8baf0dc50e1990a39e3cd926a9d}
+      \strng{fullhashraw}{d6d1c8baf0dc50e1990a39e3cd926a9d}
+      \strng{bibnamehash}{d6d1c8baf0dc50e1990a39e3cd926a9d}
+      \strng{authorbibnamehash}{d6d1c8baf0dc50e1990a39e3cd926a9d}
+      \strng{authornamehash}{b62c103cf4b9234951da17a451191042}
+      \strng{authorfullhash}{d6d1c8baf0dc50e1990a39e3cd926a9d}
+      \strng{authorfullhashraw}{d6d1c8baf0dc50e1990a39e3cd926a9d}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Cyber Security and Risk Auditing}
+      \field{number}{3}
+      \field{title}{Utilizing IDS and IPS to Improve Cybersecurity Monitoring Process}
+      \field{volume}{2025}
+      \field{year}{2025}
+      \field{pages}{77\bibrangedash 88}
+      \range{pages}{12}
+    \endentry
+    \entry{HAMIDOU2025100738}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=b38e182011adb5c195a0ec8b7c6a0816}{%
+           family={Hamidou},
+           familyi={H\bibinitperiod},
+           given={Sow\bibnamedelima Thierno},
+           giveni={S\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=74a870b56b8a94caede6d0d3b2914001}{%
+           family={Mehdi},
+           familyi={M\bibinitperiod},
+           given={Adda},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{1fdb047b0cff4f0d1f05db4e734a9019}
+      \strng{fullhash}{1fdb047b0cff4f0d1f05db4e734a9019}
+      \strng{fullhashraw}{1fdb047b0cff4f0d1f05db4e734a9019}
+      \strng{bibnamehash}{1fdb047b0cff4f0d1f05db4e734a9019}
+      \strng{authorbibnamehash}{1fdb047b0cff4f0d1f05db4e734a9019}
+      \strng{authornamehash}{1fdb047b0cff4f0d1f05db4e734a9019}
+      \strng{authorfullhash}{1fdb047b0cff4f0d1f05db4e734a9019}
+      \strng{authorfullhashraw}{1fdb047b0cff4f0d1f05db4e734a9019}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Machine Learning with Applications}
+      \field{title}{Enhancing IDS performance through a comparative analysis of Random Forest, XGBoost, and Deep Neural Networks}
+      \field{volume}{22}
+      \field{year}{2025}
+      \field{pages}{100738}
+      \range{pages}{1}
+      \keyw{Cybersecurity,Intrusion Detection System (IDS),Machine learning,Deep learning,NSL-KDD,Smote}
+    \endentry
+    \entry{xai2}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=65cb1cf0bb911840e7dfa70b35ed88c6}{%
+           family={Mohale},
+           familyi={M\bibinitperiod},
+           given={Vincent\bibnamedelima Zibi},
+           giveni={V\bibinitperiod\bibinitdelim Z\bibinitperiod}}}%
+        {{hash=b4ffbb44ad44fc4773df164a7c23d1b3}{%
+           family={Obagbuwa},
+           familyi={O\bibinitperiod},
+           given={Ibidun\bibnamedelima Christiana},
+           giveni={I\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \strng{namehash}{13f244fe8df6dec5a74eb548c70154ed}
+      \strng{fullhash}{13f244fe8df6dec5a74eb548c70154ed}
+      \strng{fullhashraw}{13f244fe8df6dec5a74eb548c70154ed}
+      \strng{bibnamehash}{13f244fe8df6dec5a74eb548c70154ed}
+      \strng{authorbibnamehash}{13f244fe8df6dec5a74eb548c70154ed}
+      \strng{authornamehash}{13f244fe8df6dec5a74eb548c70154ed}
+      \strng{authorfullhash}{13f244fe8df6dec5a74eb548c70154ed}
+      \strng{authorfullhashraw}{13f244fe8df6dec5a74eb548c70154ed}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Frontiers in Computer Science}
+      \field{title}{Evaluating machine learning-based intrusion detection systems with explainable AI: enhancing transparency and interpretability}
+      \field{volume}{7}
+      \field{year}{2025}
+    \endentry
+    \entry{ampatzi2024}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{hash=1c2ae13503fb62e16a87361273390a78}{%
+           family={Ampatzi},
+           familyi={A\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Lulea University of Technology}%
+      }
+      \strng{namehash}{1c2ae13503fb62e16a87361273390a78}
+      \strng{fullhash}{1c2ae13503fb62e16a87361273390a78}
+      \strng{fullhashraw}{1c2ae13503fb62e16a87361273390a78}
+      \strng{bibnamehash}{1c2ae13503fb62e16a87361273390a78}
+      \strng{authorbibnamehash}{1c2ae13503fb62e16a87361273390a78}
+      \strng{authornamehash}{1c2ae13503fb62e16a87361273390a78}
+      \strng{authorfullhash}{1c2ae13503fb62e16a87361273390a78}
+      \strng{authorfullhashraw}{1c2ae13503fb62e16a87361273390a78}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{How AI can Improve Intrusion Detection and Prevention System}
+      \field{type}{Dissertation}
+      \field{year}{2024}
+    \endentry
+    \entry{Ghurab_Gaphari_Alshami_Alshamy_Othman_2021}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=c50e2462e532b788a288d7f4749516c6}{%
+           family={Ghurab},
+           familyi={G\bibinitperiod},
+           given={Mossa},
+           giveni={M\bibinitperiod}}}%
+        {{hash=e93d8f2b1ddada2d6ba01c0903923c9f}{%
+           family={Gaphari},
+           familyi={G\bibinitperiod},
+           given={Ghaleb},
+           giveni={G\bibinitperiod}}}%
+        {{hash=70feddd69ba0c61b4ca9f46e25697e05}{%
+           family={Alshami},
+           familyi={A\bibinitperiod},
+           given={Faisal},
+           giveni={F\bibinitperiod}}}%
+        {{hash=dc844a69df8a8927af29313dbb049f68}{%
+           family={Alshamy},
+           familyi={A\bibinitperiod},
+           given={Reem},
+           giveni={R\bibinitperiod}}}%
+        {{hash=41f34bd8fd3fbf3d37d8f0d399bf07f2}{%
+           family={Othman},
+           familyi={O\bibinitperiod},
+           given={Suad},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{2e3d5159a350673c071545411c23dd97}
+      \strng{fullhash}{e766e26a9cac26721e8002d657dd9f28}
+      \strng{fullhashraw}{e766e26a9cac26721e8002d657dd9f28}
+      \strng{bibnamehash}{e766e26a9cac26721e8002d657dd9f28}
+      \strng{authorbibnamehash}{e766e26a9cac26721e8002d657dd9f28}
+      \strng{authornamehash}{2e3d5159a350673c071545411c23dd97}
+      \strng{authorfullhash}{e766e26a9cac26721e8002d657dd9f28}
+      \strng{authorfullhashraw}{e766e26a9cac26721e8002d657dd9f28}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Asian Journal of Research in Computer Science}
+      \field{month}{4}
+      \field{number}{4}
+      \field{title}{A Detailed Analysis of Benchmark Datasets for Network Intrusion Detection System}
+      \field{volume}{7}
+      \field{year}{2021}
+      \field{pages}{14\bibrangedash 33}
+      \range{pages}{20}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

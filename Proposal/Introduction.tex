@@ -1,0 +1,21 @@
+\chapter{Introduction}
+\section{Motivation}
+Traditional security mechanisms, such as signature-based IDS, have served as foundational components for decades. While effective against documented threats, they fail entirely against zero-day attacks. Also lack of transparency obscures the reasoning behind security decisions, creating a trust gap. A security analyst may hesitate to block a critical server if they cannot understand why an AI flagged the connection. Finally, the project is motivated by the need for more reliable evaluation frameworks. In cybersecurity, raw Accuracy can be highly misleading because normal traffic vastly outweighs malicious instances
+
+% \section{Problem Identification}
+% Existing network security systems rely heavily on rule-based and signature-based detection mechanisms. These systems are ineffective against zero-day attacks and rapidly evolving threat patterns.\par
+% Despite strong detection performance, AI/ML models suffer from the "Black Box" problem i.e. the lack of interpretability. Security analysts cannot interpret why a traffic instance is classified as malicious.\par
+
+\section{Objectives}
+\begin{itemize}
+    \item To develop system that utilizes machine learning to proactively identify and mitigate network threats executing firewall rules in real-time
+    \item To implement a multi-dimensional evaluation framework that utilizes a comprehensive suite of quantitative machine learning metrics alongside a transparency layer powered by XAI
+\end{itemize}
+
+\section{Scope of Project}
+\begin{itemize}
+    \item This project focuses exclusively on Network-based Intrusion Detection (NIDS), monitoring traffic at the network level. 
+    \item The implementation covers offline model training with near-real-time inference, targeting a functional prototype environment
+    \item Validation is conducted againsts established benchmark datasets rather than live internet traffic ensuring reproducibility.
+    \item The system automatically extracts malicious source IPs and push dynamic rules to the Linux nftables firewall to block attackers in real-time
+\end{itemize}
